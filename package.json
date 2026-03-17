@@ -1,0 +1,17 @@
+{
+  "name": "baddies-finder",
+  "version": "1.0.0",
+  "description": "Discord bot for rating baddies with AI-powered multi-factor scoring",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "better-sqlite3": "^11.7.0",
+    "dotenv": "^16.4.7",
+    "axios": "^1.7.9"
+  }
+}
